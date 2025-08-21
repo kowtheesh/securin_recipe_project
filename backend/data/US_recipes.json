@@ -1,0 +1,30 @@
+[
+  {
+    "cuisine": "American",
+    "title": "Simple Apple Pie",
+    "rating": 4.6,
+    "prep_time": 30,
+    "cook_time": 45,
+    "total_time": 75,
+    "description": "A classic apple pie recipe.",
+    "nutrients": {
+      "calories": 320,
+      "carbohydrateContent": 45,
+      "proteinContent": 3
+    },
+    "serves": "6"
+  },
+  {
+    "cuisine": "Italian",
+    "title": "Margherita Pizza",
+    "rating": "NaN",
+    "prep_time": "20",
+    "cook_time": "15",
+    "total_time": "35",
+    "description": "Simple margherita with fresh basil.",
+    "nutrients": {
+      "calories": 400
+    },
+    "serves": "2"
+  }
+]

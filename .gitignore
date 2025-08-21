@@ -1,0 +1,8 @@
+node_modules/
+.env
+dist/
+build/
+.DS_Store
+npm-debug.log
+/migrations
+/securin_recipe_project.zip
